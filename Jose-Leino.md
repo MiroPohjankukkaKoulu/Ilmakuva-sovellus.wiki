@@ -9,32 +9,16 @@ nimi:ADkiinteistö
 AD asennettu 
 uusi metsä :ADKiinteistö.intra (ADKIINTEISTO)
  
-Avaa "Active Directory Users and Computers" -sovellus AD-palvelimelta.
+Avaa "Active Directory Users and Computers" -sovellus AD-palvelimelta. tee testi käyttäjä
 
-Luo uusi tietoturvaryhmä, johon haluat liittää SQL-palvelimen käyttäjät. Esimerkiksi "SQLUsers" -ryhmä.
+Luo uusi tietoturvaryhmä, johon haluat liittää SQL-palvelimen käyttäjät. Esimerkiksi "SQLUsers" -ryhmä lisää käyttäjä testi ryhmään.
 
 ## SQL
 Win 2019 datacenter desktop
 ad Q2werty
 päivitetty 
 
-en_sql_server_2019_standard_x64_dvd_46f0ba38
-
-installation newsql ser eka listasta 
-valitty database engine services ja lisätty koneen oma administrator käyttäjä koneeseen
- ladattu SQL Server Management Studio . Kirjaudu sisään SQL-palvelimelle jollain SQL Server Authentication -käyttäjätunnuksella, jolla on riittävät oikeudet.
-
-Klikkaa SQL-palvelimen nimeä SSMS:ssä, ja valitse "Properties".
-
-Valitse "Security" välilehti, ja sitten "SQL Server and Windows Authentication mode".
-
-Tallenna asetukset ja käynnistä SQL-palvelin uudelleen.
-Verkko asetukset kuntoon "Palvelimen ad palvelimen dns  mielellää muutenkin kiinteä osoite"
-liitos adhen 
-
-
-
-Lataa SQL Serverin asennustiedostot Microsoftin sivuilta.
+Lataa SQL Serverin asennustiedostot Microsoftin sivuilta. tai katso image levyltä. 
 
 Käynnistä asennusohjelma Windows 2019 Serverissä, johon haluat asentaa SQL Serverin.
 
@@ -50,7 +34,21 @@ Käynnistä SQL Serverin asennus ja odota, että asennus on valmis.
 
 Tarkista, että SQL Server on asennettu oikein ja että se toimii odotetusti.
 
-Nyt sinulla on käytössäsi Windows 2019 Server, jossa on asennettuna SQL Server. Voit nyt käyttää SQL Serveriä ja tallentaa tietokantoja siihen. Muista myös suojata SQL Server tarvittavilla käyttöoikeusasetuksilla ja ylläpitää sitä säännöllisesti.
+
+en_sql_server_2019_standard_x64_dvd_46f0ba38
+
+installation newsql ser eka listasta 
+valitty database engine services ja lisätty koneen oma administrator käyttäjä koneeseen
+ ladattu SQL Server Management Studio . Kirjaudu sisään SQL-palvelimelle jollain SQL Server Authentication -käyttäjätunnuksella, jolla on riittävät oikeudet.
+
+Klikkaa SQL-palvelimen nimeä SSMS:ssä, ja valitse "Properties".
+
+Valitse "Security" välilehti, ja sitten "SQL Server and Windows Authentication mode".
+
+Tallenna asetukset ja käynnistä SQL-palvelin uudelleen.
+Verkko asetukset kuntoon "Palvelimen ad palvelimen dns  mielellää muutenkin kiinteä osoite"
+liitos adhen 
+
 
 
 Avaa "Active Directory Users and Computers" -sovellus AD-palvelimelta.

@@ -1,8 +1,60 @@
+## Tehtävä
+https://github.com/TiViOpetus/Jtuki/wiki/Ilmakuvasovellus
+
+
+
+
+
+
 ## Windows 10 
 Asennettu win10 mihin on asennettu kaikki päivitykset 
 katso verkkoasetukset ja liitä ad hen 
 lataa rsat etäkäyttö jutskat
-excel ctrl + h saa vaihdettua kaikki spostit oikein 
+excel ctrl + h saa vaihdettua kaikki spostit oikein  lisää kovalevyltä käyttäjien lisäys scripti.
+
+
+
+## sriptin toinen osa 
+Windows-käyttäjien lisääminen SQL Serveriin AD:sta tuodun CSV-tiedoston pohjalta voidaan toteuttaa PowerShell-skriptillä. Tässä esimerkki skriptistä, joka käy CSV-tiedoston läpi ja luo Windows-käyttäjät SQL Serveriin:
+
+PowerShell
+Copy code
+Import-Module ActiveDirectory
+Import-Module SQLPS
+
+# Määritä tiedostonimi ja polku CSV-tiedostolle
+$csvPath = "C:\kayttajat.csv"
+
+# Määritä SQL Serverin nimi ja tietokannan nimi
+$serverName = "localhost"
+$databaseName = "AdventureWorks"
+
+# Lue CSV-tiedosto
+$users = Import-Csv $csvPath
+
+# Käy läpi jokainen käyttäjä
+foreach ($user in $users) {
+
+  # Tarkista, onko käyttäjä jo olemassa Active Directoryssa
+  $adUser = Get-ADUser -Filter {SamAccountName -eq $user.SamAccountName}
+  if (!$adUser) {
+    Write-Warning "Käyttäjää ei löytynyt Active Directorysta: $($user.SamAccountName)"
+    continue
+  }
+
+  # Luo käyttäjä SQL Serveriin
+  $newUser = New-SqlLogin -ServerInstance $serverName -Database $databaseName -LoginName $user.SamAccountName -Password $user.Password
+
+  # Lisää käyttäjä rooleihin
+  foreach ($role in $user.Roles.Split(',')) {
+    Add-SqlRoleMember -ServerInstance $serverName -Database $databaseName -Role $role.Trim() -Member $newUser
+  }
+
+  Write-Output "Käyttäjä $($user.SamAccountName) luotu SQL Serveriin."
+}
+Tässä skriptissä käytetään Active Directoryn PowerShell-moduulia (ActiveDirectory) käyttäjien tarkistamiseen ja SQL Serverin PowerShell-moduulia (SQLPS) käyttäjien luomiseen ja roolien määrittämiseen. Skripti lukee CSV-tiedoston Import-Csv-komennolla, käy jokaisen käyttäjän läpi foreach-silmukassa ja tarkistaa, onko käyttäjä olemassa Active Directorysta Get-ADUser-komennolla. Jos käyttäjä löytyy, skripti luo käyttäjän SQL Serveriin New-SqlLogin-komennolla ja lisää käyttäjän määriteltyihin rooleihin Add-SqlRoleMember-komennolla.
+
+Muokkaa skriptiä vastaamaan omaa ympäristöäsi, kuten SQL Serverin nimeä ja tietokannan nimeä. Lisäksi varmista, että CSV-tiedosto sisältää tarvittavat sarakkeet, kuten SamAccountName ja Password.
 
 ## AD
 Standard desktop

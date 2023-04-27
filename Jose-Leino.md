@@ -1,7 +1,7 @@
 ## Windows 10 
 Asennettu win10 mihin on asennettu kaikki päivitykset 
 katso verkkoasetukset ja liitä ad hen 
-
+lataa rsat etäkäyttö jutskat
 
 ## AD
 Standard desktop

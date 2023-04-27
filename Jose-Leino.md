@@ -2,6 +2,7 @@
 Asennettu win10 mihin on asennettu kaikki päivitykset 
 katso verkkoasetukset ja liitä ad hen 
 lataa rsat etäkäyttö jutskat
+excel ctrl + h saa vaihdettua kaikki spostit oikein 
 
 ## AD
 Standard desktop

@@ -44,3 +44,12 @@ Kun olet psql:ssä sisällä
 
 sitten `sudo apt update` ja `sudo apt upgrade`
 sitten `sudo apt install postgis`
+
+
+Sitten asennetaan pgadmin.
+
+1.apt install curl
+2.curl https://www.pgadmin.org/static/packages_pgadmin_org.pub | sudo apt-key add
+3.sudo sh -c 'echo "deb https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/$(lsb_release -cs) pgadmin4 main" > /etc/apt/sources.list.d/pgadmin4.list && apt update'
+4.sudo apt install pgadmin4
+5.sudo /usr/pgadmin4/bin/setup-web.sh

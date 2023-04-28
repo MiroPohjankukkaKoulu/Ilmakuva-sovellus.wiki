@@ -2,13 +2,20 @@
 https://github.com/TiViOpetus/Jtuki/wiki/Ilmakuvasovellus
 
 
-
-
+## Tehty perjantain jälkeen 
+Verkkojen muutos kotiin 
+Default Gateway 192.168.196.2/1 = 192.168.101.1
+AD 192.168.231.185 = 192.168.101.121
+SQL 192.168.231.187 (ehkä)? = 192.168.196.122
+Win10  192.168.231.156 = 192.168.101.123
+win 10 =  apps/features ( add optinal feature  rsat : ad certificate service, domain service and lightweight directory services tools, group policy managemet tools remote acces management tools remotedesktop service tools server manager 
 
 
 ## Windows 10 
 Asennettu win10 mihin on asennettu kaikki päivitykset 
 Liitetty Ad hen verkkot määritelty 
+apps/features ( add optinal feature  rsat : ad certificate service, domain service and lightweight directory services tools, group policy managemet tools remote acces management tools remotedesktop service tools server manager 
+
 lataa rsat etäkäyttö jutskat
 excel ctrl + h saa vaihdettua kaikki spostit oikein  lisää kovalevyltä käyttäjien lisäys scripti.
 

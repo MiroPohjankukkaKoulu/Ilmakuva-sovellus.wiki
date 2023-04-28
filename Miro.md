@@ -59,3 +59,16 @@ teemme seuraavasti:
 sudo /usr/pgadmin4/bin/setup-web.sh
 
 nyt pgadminia voi käyttää osoitteessa http://localhost/pgadmin4
+
+
+https://computingforgeeks.com/join-ubuntu-debian-to-active-directory-ad-domain/
+liitytään domainiin:
+1. sudo hostnamectl set-hostname ubuntupostgres
+2. sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+3. sudo realm discover Kiinteisto.intra
+4. sudo realm join -U Administrator Kiinteisto.intra
+5. sudo pam-auth-update
+6. Valitse OK ja varmista että “activate mkhomedir” on valittu.
+7. sudo systemctl restart sssd
+8. Jos kaikki toimii komennon`id jmutai` pitäisi näyttää ad tunnuksia
+9.

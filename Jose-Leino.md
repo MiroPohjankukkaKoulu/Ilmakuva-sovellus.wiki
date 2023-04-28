@@ -71,7 +71,10 @@ Luo uusi tietoturvaryhmä, johon haluat liittää SQL-palvelimen käyttäjät. E
 ## SQL
 Win 2019 datacenter desktop
 ad Q2werty
-päivitetty 
+päivitetty  
+Liitetty domainiin 
+
+Sql serveri Database Engine Services  asennettu sql serverin nimi MSSQLSERVER. 
 
 Lataa SQL Serverin asennustiedostot Microsoftin sivuilta. tai katso image levyltä. 
 

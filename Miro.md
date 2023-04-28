@@ -30,7 +30,7 @@ sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan:
 host all all 192.168.192.0/24 scram-sha-256
 
 Sitten palomuuri,
-lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus. Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE" Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432) sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran add nappia Jos ei toimi tee sudo ufw allow from 192.168.192.0/24 to any port 5432
+lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus. Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE" Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432) sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran add nappia Jos ei toimi tee `sudo ufw allow from 192.168.231.0/24 to any port 5432` ja `sudo ufw allow from 192.168.231.0/24 to any port 80` ja `sudo ufw allow from 192.168.231.0/24 to any port 443`
 
 
 Sitten postgressiin käyttäjä:
@@ -53,3 +53,9 @@ Sitten asennetaan pgadmin.
 3.sudo sh -c 'echo "deb https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/$(lsb_release -cs) pgadmin4 main" > /etc/apt/sources.list.d/pgadmin4.list && apt update'
 4.sudo apt install pgadmin4
 5.sudo /usr/pgadmin4/bin/setup-web.sh
+
+Kun apache aukeaa webbiin osoitteella http://localhost 
+teemme seuraavasti:
+sudo /usr/pgadmin4/bin/setup-web.sh
+
+nyt pgadminia voi käyttää osoitteessa http://localhost/pgadmin4

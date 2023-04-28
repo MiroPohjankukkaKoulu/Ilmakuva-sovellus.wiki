@@ -8,7 +8,7 @@ https://github.com/TiViOpetus/Jtuki/wiki/Ilmakuvasovellus
 
 ## Windows 10 
 Asennettu win10 mihin on asennettu kaikki päivitykset 
-katso verkkoasetukset ja liitä ad hen 
+Liitetty Ad hen verkkot määritelty 
 lataa rsat etäkäyttö jutskat
 excel ctrl + h saa vaihdettua kaikki spostit oikein  lisää kovalevyltä käyttäjien lisäys scripti.
 
@@ -60,9 +60,17 @@ Muokkaa skriptiä vastaamaan omaa ympäristöäsi, kuten SQL Serverin nimeä ja 
 Standard desktop
 päivitetty
 nimi:ADkiinteistö vaihdettu kiinteisto.intra  netBIOS domain name : KIINTEISTO
-AD asennettu 
-Ethernet0 = 192.168.231.159
+AD asennettu  
+Ethernet0 = 192.168.231.185
 ie enhanced security configuration     AD off users on 
+Ethernet adapter Ethernet0:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::c0fd:afde:6fdd:7212%4
+   IPv4 Address. . . . . . . . . . . : 192.168.231.185
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.231.1
+
  
 Avaa "Active Directory Users and Computers" -sovellus AD-palvelimelta. tee testi käyttäjä
 
@@ -75,10 +83,13 @@ päivitetty
 Liitetty domainiin 
 
 Sql serveri Database Engine Services  asennettu sql serverin nimi MSSQLSERVER. 
+Specify SQL SERVER admin SQLCOMPUTER\Administrator (administrator) koneen paikkallinen käyttäjä
+
 
 Lataa SQL Serverin asennustiedostot Microsoftin sivuilta. tai katso image levyltä. 
 
 Käynnistä asennusohjelma Windows 2019 Serverissä, johon haluat asentaa SQL Serverin.
+Lisätty SSMS setup
 
 Valitse haluamasi asennustyyppi ja asetusvaihtoehdot. Voit esimerkiksi valita "SQL Server Feature Installation" ja asentaa vain tarvittavat komponentit.
 

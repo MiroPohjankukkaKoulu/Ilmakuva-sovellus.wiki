@@ -59,9 +59,10 @@ Muokkaa skriptiä vastaamaan omaa ympäristöäsi, kuten SQL Serverin nimeä ja 
 ## AD
 Standard desktop
 päivitetty
-nimi:ADkiinteistö
+nimi:ADkiinteistö vaihdettu kiinteisto.intra  netBIOS domain name : KIINTEISTO
 AD asennettu 
-uusi metsä :ADKiinteistö.intra (ADKIINTEISTO)
+Ethernet0 = 192.168.231.159
+ie enhanced security configuration     AD off users on 
  
 Avaa "Active Directory Users and Computers" -sovellus AD-palvelimelta. tee testi käyttäjä
 

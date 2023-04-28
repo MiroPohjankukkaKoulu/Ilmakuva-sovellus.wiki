@@ -9,7 +9,8 @@ AD 192.168.231.185 = 192.168.101.121
 SQL 192.168.231.187 (ehkä)? = 192.168.196.122
 Win10  192.168.231.156 = 192.168.101.123
 win 10 =  apps/features ( add optinal feature  rsat : ad certificate service, domain service and lightweight directory services tools, group policy managemet tools remote acces management tools remotedesktop service tools server manager 
-
+Ad lisätty käyttäjä testi:lisätty ad groupiin
+Rsat testattu toimivaksi ja käyttäjä testi toimii. 
 
 ## Windows 10 
 Asennettu win10 mihin on asennettu kaikki päivitykset 

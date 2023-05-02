@@ -30,6 +30,20 @@ Käyttäjä saa sähköpostiviestin, jossa on ohjeet kirjautumiseen WebODM-palve
 Huomaa, että uuden käyttäjän luominen edellyttää pääkäyttäjän oikeuksia WebODM-palvelussa. Jos et ole pääkäyttäjä, sinun on pyydettävä pääkäyttäjältä oikeuksia käyttäjien hallintaan.
 
 
+## Voit käyttää seuraavaa komentoa asettaaksesi palomuurisäännön, joka sallii liikenteen Windows-työasemalta Ubuntu-koneelle:
+
+css
+Copy code
+sudo ufw allow from <windows-työaseman-IP> to any port 8000
+Korvaa <windows-työaseman-IP> Windows-työaseman IP-osoitteella, joka on yhteydessä Ubuntu-koneeseen. Portti 8000 on oletusportti, jota WebODM käyttää, mutta jos käytät eri porttia, korvaa se porttinumerolla.
+
+Voit tarkistaa ufw:n tilan ja säännöt komennolla:
+
+lua
+Copy code
+sudo ufw status
+Jos palomuuri on käytössä, sääntö pitäisi näkyä luettelossa. Huomaa, että joskus palomuurin asetukset voivat olla monimutkaisia, ja joskus on tarpeen muuttaa myös muiden palomuurien tai reitittimien asetuksia. Lisätietoja ufw:n käytöstä ja mukauttamisesta löytyy Ubuntu:n virallisesta dokumentaatiosta.
+
 
 
 

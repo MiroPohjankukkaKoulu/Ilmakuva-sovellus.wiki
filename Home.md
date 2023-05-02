@@ -10,7 +10,7 @@
 ## SRV2 Ubuntu kone
 blaa blaa 
 
-# Postgresql
+###  Postgresql
 ```
 ohjeet 
 ```

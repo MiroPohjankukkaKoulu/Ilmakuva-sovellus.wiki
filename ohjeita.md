@@ -11,5 +11,28 @@ Tallenna yhteysasetukset ja yritä muodostaa yhteys palvelimeen.
 
 Kun yhteys on muodostettu, voit käyttää Wbodm-ohjelmaa tietokantapalvelimella olevien tietokantojen hallintaan ja tietojen käsittelyyn.
 
+## WebODM-palveluun uusien käyttäjien lisääminen tapahtuu seuraavasti:
+
+Kirjaudu sisään WebODM-palveluun pääkäyttäjänä.
+
+Valitse "Users" tai vastaava toiminto, joka avaa käyttäjähallinnan.
+
+Valitse "Add User" tai vastaava toiminto, joka avaa lomakkeen uuden käyttäjän lisäämiseksi.
+
+Syötä tarvittavat tiedot, kuten käyttäjänimi, sähköpostiosoite ja salasana.
+
+Valitse käyttäjälle halutut oikeudet ja roolit. Esimerkiksi voit määrittää, voiko käyttäjä luoda uusia projekteja tai tarkastella vain tiettyjä projekteja.
+
+Tallenna uuden käyttäjän tiedot.
+
+Käyttäjä saa sähköpostiviestin, jossa on ohjeet kirjautumiseen WebODM-palveluun.
+
+Huomaa, että uuden käyttäjän luominen edellyttää pääkäyttäjän oikeuksia WebODM-palvelussa. Jos et ole pääkäyttäjä, sinun on pyydettävä pääkäyttäjältä oikeuksia käyttäjien hallintaan.
+
+
+
+
+
+
 ## postgis
 https://scdm.geography.wisc.edu/2020/12/08/spatial-database-connect-to-postgresql-postgis-through-qgis/#:~:text=Spatial%20Database%3A%20Connect%20to%20PostgreSQL%2FPostGIS%20Through%20QGIS%201.,configure%20the%20PostGIS%20server%2C%20and%20database%20%28nyc1%29.%20

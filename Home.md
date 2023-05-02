@@ -8,7 +8,12 @@
 ## SRV1 Ubuntu kone
 
 ## SRV2 Ubuntu kone
+blaa blaa 
 
+# Postgresql
+```
+ohjeet 
+```
 ## Windows työasema
 ```
 -Windows 10 64bit

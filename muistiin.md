@@ -1,0 +1,2 @@
+Käyttäjien siirtäminen Active Directorysta SQL-palvelimeen:
+Voit käyttää useita eri työkaluja, kuten SQL Server Management Studioa tai PowerShellia, käyttäjien siirtämiseen Active Directorysta SQL-palvelimeen. Tämä tapahtuu yleensä luomalla SQL Autentikointi -käyttäjät SQL-palvelimella ja määrittämällä ne vastaamaan Active Directoryn käyttäjien tietoja.

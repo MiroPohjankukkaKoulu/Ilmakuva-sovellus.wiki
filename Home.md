@@ -1,5 +1,10 @@
 ## Windows Server 2019 AD 
-
+```
+- Windows Server 2019
+- nimetty tietokone ADKiinteisto
+- Active directory oletusasetuksilla
+- Uusi metsä 
+```
 ## SRV1 Ubuntu kone
 
 ## SRV2 Ubuntu kone

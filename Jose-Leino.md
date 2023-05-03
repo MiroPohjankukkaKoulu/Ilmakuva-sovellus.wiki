@@ -142,3 +142,39 @@ Tallenna muutokset ja käynnistä SQL-palvelin uudelleen.
 Nyt SQL-palvelin on liitetty Active Directoryyn, ja voit käyttää AD:n käyttäjätunnuksia ja salasanoja SQL-palvelimelle kirjautumiseen.
 
 Sama toiminto tulee tehdä myös Windows 10 työasemalle. Ohjeet ovat samankaltaiset kuin edellä, mutta nyt sinun tulee liittää Windows 10 työasema AD-domeeniin Active Directory Users and Computers sovelluksen avulla. Tämän jälkeen voit käyttää AD-käyttäjätunnuksia ja salasanoja kirjautumiseen Windows 10 työasemalle.
+
+Voit käyttää PowerShellia CSV-tiedoston lukemiseen ja sen jälkeen käyttää SQL-komentoja SQL Serveriin yhdistämiseksi ja käyttäjien lisäämiseksi.
+
+Tässä on esimerkki PowerShell-skriptistä, joka käyttää SQL-komentoja SQL Serveriin käyttäjän lisäämiseksi CSV-tiedoston perusteella:
+
+```
+# Yhdistä SQL Serveriin
+$connectionString = "Server=sqlserver;Database=database_name;Integrated Security=True"
+$connection = New-Object System.Data.SqlClient.SqlConnection($connectionString)
+$connection.Open()
+
+# Lue CSV-tiedosto
+$users = Import-Csv -Path "C:\path\to\users.csv"
+
+# Käy läpi jokainen käyttäjä ja lisää SQL Serveriin
+foreach ($user in $users) {
+    $domain = $user.Domain
+    $username = $user.Username
+
+    # Luo LOGIN SQL Serveriin
+    $loginCommand = "CREATE LOGIN [$domain\$username] FROM WINDOWS"
+    $loginCommand = New-Object System.Data.SqlClient.SqlCommand($loginCommand, $connection)
+    $loginCommand.ExecuteNonQuery()
+
+    # Luo USER SQL Serveriin
+    $userCommand = "USE [database_name]; CREATE USER [$domain\$username] FOR LOGIN [$domain\$username]"
+    $userCommand = New-Object System.Data.SqlClient.SqlCommand($userCommand, $connection)
+    $userCommand.ExecuteNonQuery()
+}
+
+# Sulje yhteys SQL Serveriin
+$connection.Close()
+```
+Tämä skripti lukee CSV-tiedoston, joka sisältää käyttäjien tiedot, ja käy läpi jokaisen käyttäjän. Sen jälkeen se luo SQL-komennot SQL Serveriin LOGIN- ja USER-tilien luomiseksi jokaiselle käyttäjälle. Skripti yhdistää myös SQL Serveriin käyttäen integroitua tietoturvaa.
+
+Muista vaihtaa "sqlserver" oikeaksi SQL Serverin nimikkeeksi, "database_name" oikeaksi tietokannan nimeksi ja "C:\path\to\users.csv" oikeaksi poluksi CSV-tiedostoon, joka sisältää käyttäjien tiedot. Lisäksi sinun on mukautettava CSV-tiedosto vastaamaan tietoja, joita käytät käyttäjien luomiseen Active Directoryssä.

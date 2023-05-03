@@ -178,3 +178,34 @@ $connection.Close()
 Tämä skripti lukee CSV-tiedoston, joka sisältää käyttäjien tiedot, ja käy läpi jokaisen käyttäjän. Sen jälkeen se luo SQL-komennot SQL Serveriin LOGIN- ja USER-tilien luomiseksi jokaiselle käyttäjälle. Skripti yhdistää myös SQL Serveriin käyttäen integroitua tietoturvaa.
 
 Muista vaihtaa "sqlserver" oikeaksi SQL Serverin nimikkeeksi, "database_name" oikeaksi tietokannan nimeksi ja "C:\path\to\users.csv" oikeaksi poluksi CSV-tiedostoon, joka sisältää käyttäjien tiedot. Lisäksi sinun on mukautettava CSV-tiedosto vastaamaan tietoja, joita käytät käyttäjien luomiseen Active Directoryssä.
+
+## Adesta Script Sql 
+Tässä on esimerkkiskripti, joka luo yhteyden SQL Serveriin ja lisää käyttäjät AD:sta CSV-tiedoston perusteella:
+```
+# Lataa SQL Server -moduuli
+Import-Module SqlServer
+
+# Yhdistä SQL Serveriin
+$SqlServer = "localhost"
+$Database = "TietokantaNimi"
+$SqlCred = Get-Credential
+$SqlConnection = New-SqlConnection -ServerInstance $SqlServer -Database $Database -Credential $SqlCred
+
+# Lue käyttäjät CSV-tiedostosta ja lisää heidät SQL Serveriin
+$Users = Import-Csv -Path "C:\Users\UserName\Documents\Users.csv"
+foreach ($User in $Users) {
+    $Domain = $User.Domain
+    $UserName = $User.UserName
+    $SqlQuery = "CREATE LOGIN [$Domain\$UserName] FROM WINDOWS;
+                 USE [$Database];
+                 CREATE USER [$Domain\$UserName] FOR LOGIN [$Domain\$UserName];"
+    $SqlCommand = New-SqlCommand -Connection $SqlConnection -CommandText $SqlQuery
+    $SqlCommand.ExecuteNonQuery() | Out-Null
+}
+
+# Sulje SQL-yhteys
+$SqlConnection.Close()
+```
+Muokkaa koodia vastaamaan omaa ympäristöäsi. Muuta $SqlServer ja $Database vastaamaan SQL Server -ympäristöäsi. Muuta CSV-tiedoston polku vastaamaan omaa polkuasi ja tiedostonimeäsi. Lisäksi määritä $Domain ja $UserName vastaamaan CSV-tiedoston sarakeotsikoita.
+
+Jos käyttäjät ovat jo olemassa SQL Serverissä, voit jättää pois "CREATE LOGIN" -osan SQL-kyselystä ja lisätä käyttäjät vain "CREATE USER" -kyselyllä.

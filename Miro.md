@@ -70,5 +70,4 @@ liitytään domainiin:
 5. sudo pam-auth-update
 6. Valitse OK ja varmista että “activate mkhomedir” on valittu.
 7. sudo systemctl restart sssd
-8. Jos kaikki toimii komennon`id jmutai` pitäisi näyttää ad tunnuksia
-9.
+8. Jos kaikki toimii komennon`id "username"` pitäisi näyttää ad tunnuksia

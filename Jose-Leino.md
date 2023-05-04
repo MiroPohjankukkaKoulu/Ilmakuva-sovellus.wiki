@@ -91,7 +91,7 @@ Liitetty domainiin
 
 Sql serveri Database Engine Services  asennettu sql serverin nimi MSSQLSERVER. 
 Specify SQL SERVER admin SQLCOMPUTER\Administrator (administrator) koneen paikkallinen käyttäjä
-
+ADDB on databasen nimi
 
 Lataa SQL Serverin asennustiedostot Microsoftin sivuilta. tai katso image levyltä. 
 

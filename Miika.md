@@ -89,3 +89,14 @@ Asenna Pip, Git, Python3 ja Docker
 	WebODM pääkäyttötunnus
 	käyttäjänimi: Administrator
 	salasana: Q2werty7
+
+Lisätään WebODM Linux kone AD:hen: (https://ubuntu.com/server/docs/service-sssd-ad)
+
+
+Avataan portti linux koneelta käyttäen "ufw" komentoa:
+
+	Asenna ensin gufw paketti komennolla:
+		$ sudo apt install gufw
+
+	Avataan portti 8000 liikenteelle:
+		$ sudo ufw allow 8000/tcp

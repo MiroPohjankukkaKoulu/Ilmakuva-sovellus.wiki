@@ -6,3 +6,5 @@ WebODM yhdistäminen postgreSQL https://hub.docker.com/r/dbrosy/webodm
 
 
 webodm ja qgis video https://www.youtube.com/watch?v=c38DUn7kKYk
+
+Opendronemap test images: https://www.opendronemap.org/odm/datasets/

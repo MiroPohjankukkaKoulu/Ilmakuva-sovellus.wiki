@@ -3,3 +3,6 @@ Voit käyttää useita eri työkaluja, kuten SQL Server Management Studioa tai P
 
 
 WebODM yhdistäminen postgreSQL https://hub.docker.com/r/dbrosy/webodm 
+
+
+webodm ja qgis video https://www.youtube.com/watch?v=c38DUn7kKYk

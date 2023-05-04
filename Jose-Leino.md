@@ -69,6 +69,7 @@ AD asennettu
 Ethernet0 = 192.168.231.185
 ie enhanced security configuration     AD off users on 
 Ethernet adapter Ethernet0:
+DNS Root hintsiin lisätty 8.8.8.8 Google.com
 
    Connection-specific DNS Suffix  . :
    Link-local IPv6 Address . . . . . : fe80::c0fd:afde:6fdd:7212%4

@@ -70,6 +70,7 @@ Ethernet0 = 192.168.231.185
 ie enhanced security configuration     AD off users on 
 Ethernet adapter Ethernet0:
 DNS Root hintsiin lisätty 8.8.8.8 Google.com
+CSV. tekstiä muutettu siten että Ä kirjain on korvattu A kirjaimella jotta AD tunnistaa nämä paremmin.
 
    Connection-specific DNS Suffix  . :
    Link-local IPv6 Address . . . . . : fe80::c0fd:afde:6fdd:7212%4

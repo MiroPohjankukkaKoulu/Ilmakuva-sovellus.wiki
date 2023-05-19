@@ -74,5 +74,5 @@ liitytään domainiin:
 
 
 database name= kiinteisto
-username= Postgress
+username= Postgresss
 pw= Q2werty

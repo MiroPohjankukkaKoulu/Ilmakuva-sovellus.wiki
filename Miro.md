@@ -73,6 +73,6 @@ liitytään domainiin:
 8. Jos kaikki toimii komennon`id "username"` pitäisi näyttää ad tunnuksia
 
 
-database name= kiinteisto
+database name= Kiinteisto
 username= Postgresss
 pw= Q2werty

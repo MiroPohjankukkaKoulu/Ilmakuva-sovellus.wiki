@@ -9,6 +9,7 @@ Kun kone on päällä, päivitä se komenolla `sudo apt-get update` ja `sudo apt
 
 Sitten postgres asennus:
 
+'''
 1. sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 
 2. wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
@@ -18,6 +19,7 @@ Sitten postgres asennus:
 4. sudo apt-get -y install postgresql-15
 
 Asennus on valmis.
+'''
 
 Sitten määritellään asetukset ja muutenkin configuroidaan.
 

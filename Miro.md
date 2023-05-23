@@ -9,7 +9,6 @@ Kun kone on päällä, päivitä se komenolla `sudo apt-get update` ja `sudo apt
 
 Sitten postgres asennus:
 
-´´´
 1. sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 
 2. wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
@@ -19,20 +18,19 @@ Sitten postgres asennus:
 4. sudo apt-get -y install postgresql-15
 
 Asennus on valmis.
-´´´
 
 Sitten määritellään asetukset ja muutenkin configuroidaan.
 
 1. cd /etc/postgresql/15/main/
 2. sudo nano postgresql.conf
-3. siellä connection settings kohta "#listen_addresses = "local host"" muutetaan: listen_addresses = '*' (risuaita alusta pois sekä viimeneinen osa muutetaan tähteen.)
+3. siellä connection settings kohta "#listen_addresses = 'local host'" muutetaan: listen_addresses = '*' (risuaita alusta pois sekä viimeneinen osa muutetaan tähteen.)
 sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan: superuser_reserved_connections = 3 (risuaita pois)
 4. Pysy main hakemiston alla ja tee `sudo nano pg_hba.conf` sinne lisää ipv6 tekstien alle tämä:
 #Allow connections from local network
-host all all 192.168.192.0/24 scram-sha-256
+host all all 192.168.231.0/24 scram-sha-256
 
 Sitten palomuuri,
-lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus. Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE" Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432) sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran add nappia Jos ei toimi tee `sudo ufw allow from 192.168.231.0/24 to any port 5432` ja `sudo ufw allow from 192.168.231.0/24 to any port 80` ja `sudo ufw allow from 192.168.231.0/24 to any port 443`
+tee `sudo ufw allow from 192.168.231.0/24 to any port 5432` ja `sudo ufw allow from 192.168.231.0/24 to any port 80` ja `sudo ufw allow from 192.168.231.0/24 to any port 443`
 
 
 Sitten postgressiin käyttäjä:
@@ -40,9 +38,9 @@ Sitten postgressiin käyttäjä:
 2. psql
 Kun olet psql:ssä sisällä 
 3. CREATE ROLE käyttäjänimi PASSWORD 'salasana' SUPERUSER INHERIT LOGIN; 
-(Salasana = Q2werty ||| Käyttäjä postgres,postgress,postgresss) tai voit vaihtaa postgres salasanan `ALTER USER `käyttäjänimi` PASSWORD 'uusisalasana'`
+(Salasana = Q2***** ||| Käyttäjä postgres,postgresss) tai voit vaihtaa postgres salasanan `ALTER USER `käyttäjänimi` PASSWORD 'uusisalasana'`
 
-/du komennolla näet käyttäjän nimen kun olet psql paikassa.
+\du komennolla näet käyttäjän nimen kun olet psql.
 
 sitten `sudo apt update` ja `sudo apt upgrade`
 sitten `sudo apt install postgis`

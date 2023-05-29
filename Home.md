@@ -8,11 +8,13 @@
 ## SRV1 Ubuntu kone
 
 ## SRV2 Ubuntu kone
-blaa blaa 
 
 ###  Postgresql
+database name= Kiiinteisto
+username= Postgres
+password= Q2werty
 ```
-ohjeet 
+
 ```
 ## Windows työasema
 ```

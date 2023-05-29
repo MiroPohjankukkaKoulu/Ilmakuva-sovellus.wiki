@@ -87,8 +87,7 @@ liitytään domainiin:
 
 
 database name= Kiinteisto
-username= Postgresss
-pw= Q2werty
+username= Postgres
+password= Q2werty
 
-käyttäjä: postgres
-salasana: Q3werty
+

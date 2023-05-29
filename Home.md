@@ -10,8 +10,8 @@
 ## SRV2 Ubuntu kone
 
 ###  Postgresql
-|*|*|
 |||
+|---|---|
 Database name | Kiiinteisto 
 Username | Postgres 
 Password | Q2werty

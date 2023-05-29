@@ -12,9 +12,9 @@
 ###  Postgresql
 |*|*|
 |||
-Database name= Kiiinteisto 
-Username= Postgres 
-Password= Q2werty
+Database name | Kiiinteisto 
+Username | Postgres 
+Password | Q2werty
 
 ```
 https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi

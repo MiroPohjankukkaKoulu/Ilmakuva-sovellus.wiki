@@ -5,9 +5,22 @@ Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-de
 Käyttäjänimi: User
 Salasana: Q2*****
 
-Kun kone on päällä, päivitä se komenolla `sudo apt-get update` ja `sudo apt-get upgrade`
+Ensin päivitä kone: `sudo apt-get update` ja `sudo apt-get upgrade`
+
+https://computingforgeeks.com/join-ubuntu-debian-to-active-directory-ad-domain/
+Domainiin liittyminen:
+1. sudo hostnamectl set-hostname ubuntupostgres
+2. sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+3. sudo realm discover Kiinteisto.intra
+4. sudo realm join -U Administrator Kiinteisto.intra
+5. sudo pam-auth-update
+6. Valitse OK ja varmista että “activate mkhomedir” on valittu.
+7. sudo systemctl restart sssd
+8. Jos kaikki toimii komennon`id "username"` pitäisi näyttää ad tunnuksia
 
 Sitten postgres asennus:
+
+Jos et viellä ole päivittänyt konettasi, tee se:`sudo apt-get update` ja `sudo apt-get upgrade`
 
 1. sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 
@@ -38,7 +51,7 @@ Sitten postgressiin käyttäjä:
 2. psql
 Kun olet psql:ssä sisällä 
 3. CREATE ROLE käyttäjänimi PASSWORD 'salasana' SUPERUSER INHERIT LOGIN; 
-(Salasana = Q2***** ||| Käyttäjä postgres,postgresss) tai voit vaihtaa postgres salasanan `ALTER USER `käyttäjänimi` PASSWORD 'uusisalasana'`
+(Salasana = Q2***** ||| Käyttäjä postgres) tai voit vaihtaa postgres salasanan `ALTER USER `käyttäjänimi` PASSWORD 'uusisalasana'`
 
 \du komennolla näet käyttäjän nimen kun olet psql.
 

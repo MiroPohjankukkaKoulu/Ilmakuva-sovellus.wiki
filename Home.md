@@ -10,13 +10,15 @@
 ## SRV2 Ubuntu kone
 
 ###  Postgresql
-|||
+
+[Postgres ja Pgadmin asennus ja konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi)
+
 |---|---|
 Database name | Kiiinteisto 
 Username | Postgres 
 Password | Q2werty
 
-[Postgres ja Pgadmin asennus ja konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi)
+
 
 ## Windows työasema
 ```

@@ -12,9 +12,6 @@ Asenna ufw palomuuri ja kytke se päälle:
 ```$ sudo apt get install ufw -y```
 ```$ sudo ufw enable```		(Jos palomuuri täytyy jostain syystä saada pois käytöstä, käytä komentoa ```$ sudo ufw disable```)
 
-Avaa palomuurin portti 80 liikenteelle nginxiä varten:
-```$ sudo ufw allow from 192.168.231.0/24 to any port 80```
-
 Lisätään WebODM Linux kone AD:hen: (https://ubuntu.com/server/docs/service-sssd-ad)
 
 Vaihdetaan ensin tietokoneen nimi:

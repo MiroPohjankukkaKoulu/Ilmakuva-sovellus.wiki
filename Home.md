@@ -47,20 +47,6 @@ QGIS: Asennettu polkuun C:\Program Files\QGIS 3.30.2\
 
 ## SRV1 Ubuntu kone
 
-Ubuntu 22.04 Desktop			
-
-
-Päivitetään ubuntu ensin:
-```sudo apt-get update & sudo apt-get upgrade -y```
-
-Asetetaan salasana root käyttäjälle:
-```$ sudo passwd root```
-salasana: Q2werty7
-
-Asenna ufw palomuuri ja kytke se päälle:
-```$ sudo apt get install ufw -y```
-```$ sudo ufw enable```		(Jos palomuuri täytyy jostain syystä saada pois käytöstä, käytä komentoa ```$ sudo ufw disable```)
-
 ## SRV2 Ubuntu kone
 
 Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)

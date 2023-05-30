@@ -6,6 +6,21 @@
 - Uusi metsä 
 ```
 ## Window 10 työasema 
+Yleiset asetukset: Suomen kieli, englantilainen näppäinasettelu. Järjestelmän nimi: Windows10Työasema. Käyttäjä: User (ilman salasanaa).
+
+Liittyminen domainiin: Järjestelmä liitetty Kiinteisto.intra-domainiin.
+
+Päivitykset ja lisäasennukset: Windows päivitetty, VMware Tools asennettu. Lisäasennuskyselyihin vastattu kielteisesti tai tarvittaessa.
+
+Verkkoyhteydet: Ethernet-adapteri Ethernet0 määritetty. IP-osoite: 192.168.231.176, Gateway: 192.168.231.1, DNS: 192.168.231.153.
+
+Ohjelma-asennukset: RSAT Active Directory Domain Services, Lightweight Directory Tools, QGIS 3.30.2-1, pgAdmin 4 v7, DBeaver Community 23.0.3 ja PuTTY 0.78 asennettu.
+
+Jakokansio: Luotu kansio, johon on jaettu asennustiedostot DBeaver, PuTTY, pgAdmin ja SSMS domain admin -ryhmälle.
+
+QGIS: Asennettu polkuun C:\Program Files\QGIS 3.30.2\
+
+
 ## SRV1 Ubuntu kone
 
 ## SRV2 Ubuntu kone

@@ -14,7 +14,7 @@ Päivitykset ja lisäasennukset: Windows ja VMware Tools päivitetty.
 
 Verkkoyhteydet: IP-osoite: 192.168.231.151, Gateway: 192.168.231.1, DNS: 192.168.231.153.
 
-SQL Server -asennus:
+SQL Server -asennus:[Sql Asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/SQL-Severin-asennus-ja-konfiguraatio)
 
 Asennettu oletusinstanssi (Instance ID: MSSQLSERVER).
 SQL Server Agent, Database Engine ja Server Browser määritetty automaattikäynnistykseen.

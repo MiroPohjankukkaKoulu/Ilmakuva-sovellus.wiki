@@ -2,6 +2,7 @@ Asenna nginx:
 ```$ sudo apt install nginx```
 
 Muokkaa nginx konfikuraatiota:
+
 ```$ sudo nano /etc/nginx/sites-available/webodm```
 
 

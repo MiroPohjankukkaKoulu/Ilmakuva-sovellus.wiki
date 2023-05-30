@@ -2,9 +2,11 @@ Ubuntu 22.04 Desktop
 
 
 Päivitetään ubuntu ensin:
+
 ```sudo apt-get update & sudo apt-get upgrade -y```
 
 Asetetaan salasana root käyttäjälle:
+
 ```$ sudo passwd root```
 salasana: Q2werty7
 
@@ -25,19 +27,25 @@ Ladataan ja asennetaan tarvittavat paketit:
 ```$ sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
 
 Etsitään foresti:
+
 ```$ sudo realm -v discover Kiinteisto.intra```
 
 Yhdistetään forestiin käyttäjällä Administrator:
+
 ```$ sudo realm join -U Administrator Kiinteisto.intra```
 
 Realm työkalu ei itse lisää käyttäjälle kotihakemistoa vaan hakemisto pitää luoda seuraavalla komennolla:
+
 ```$ sudo pam-auth-update --enable mkhomedir```
 
 Vielä viimeiseksi käynnistetään sssd palvelu uudelleen:
+
 ```$ sudo systemctl restart sssd```
 
 Lisätään vielä AD:hen luotu sudo käyttäjäryhmä sudoers.conf
+
 ```$ sudo visudo```
 
 Ja lisätään tiedostoon seuraava lause jotta sudo ryhmässä olevat AD käyttäjät saavat sudo oikeudet
+
 ```%sudo@kiinteisto.intra ALL=(ALL:ALL) ALL```

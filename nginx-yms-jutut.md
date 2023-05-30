@@ -1,7 +1,7 @@
-(https://ubuntu.com/tutorials/install-and-configure-nginx#4-setting-up-virtual-host)
 Asenna nginx:
 ```$ sudo apt install nginx```
-
+Muokkaa nginx konfikuraatiota:
+```$ sudo nano /etc/nginx/sites-available/webodm```
 
 
 

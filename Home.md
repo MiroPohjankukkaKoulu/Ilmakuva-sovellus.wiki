@@ -48,6 +48,8 @@ QGIS: Asennettu polkuun C:\Program Files\QGIS 3.30.2\
 ## SRV1 Ubuntu kone
 
 Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)
+[Linux SRV1 Asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Linux-SRV1)
+
 
 Linux käyttäjätunnukset:
 |Käyttäjänimi|Salasana|
@@ -56,7 +58,6 @@ User | Q2werty
 root | Q2werty7
 
 [Docker ja kilkkeiden asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Docker-ja-kilkkeet-asennus-ja-konfigurointi)
-
 
 
 |Ohjelma|Käyttäjänimi|Salasana|

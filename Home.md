@@ -1,4 +1,4 @@
-[Postgres ja Pgadmin asennus ja konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi)## Windows Server 2019 AD 
+## Windows Server 2019 AD 
 ```
 - Windows Server 2019
 - nimetty tietokone ADKiinteisto

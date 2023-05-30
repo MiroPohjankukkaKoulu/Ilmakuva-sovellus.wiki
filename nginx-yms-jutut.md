@@ -4,7 +4,7 @@ Asenna nginx:
 Tee webodm konfikuraatio nginxiin:
 ```$ sudo nano /etc/nginx/sites-available/webodm```
 
-Lisää seuraava juuri avaamaanne tiedostoon:
+Lisää seuraava avautuneeseen tiedostoon:
 ```server {
     listen 80;
     server_name webodm.kiinteisto.com;
@@ -18,8 +18,22 @@ Lisää seuraava juuri avaamaanne tiedostoon:
 }
 ```
 
+Tee portainer konfiguraatio nginxiin:
+```$ sudo nano /etc/nginx/sites-available/webodm```
 
+Lisää seuraava avautuneeseen tiedostoon:
+```server {
+    listen 9445;
+    server_name portainer.kiinteisto.com;
 
+    location / {
+        proxy_pass http://192.168.231.156:9445;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+}
+```
 
 
 

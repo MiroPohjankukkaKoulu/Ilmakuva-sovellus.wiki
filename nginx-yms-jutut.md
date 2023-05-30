@@ -1,3 +1,13 @@
+(https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx)
+```$ sudo apt install nginx```
+
+
+
+
+
+
+
+
 git clone https://github.com/OpenDroneMap/WebODM --config core.autocrlf=input --depth 1
 cd WebODM
 sudo usermod -aG docker $USER

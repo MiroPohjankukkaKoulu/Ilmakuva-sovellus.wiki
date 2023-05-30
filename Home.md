@@ -13,6 +13,7 @@ Active Directory Domain Services (AD DS): Asennettu ja promotoitu domain control
 Uusi metsä: Kiinteisto.intra
 Directory Services Restore Mode (DSRM) salasana: Q2werty
 NetBIOS-nimi: KIINTEISTO
+
 Asennus ja konfiguraatiot: [AD konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/AD-ASENNUS-JA-KONFIGURAATIO)
 
 ## Windows SQL serveri

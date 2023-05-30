@@ -6,7 +6,8 @@ Asenna Webmin ajamalla seuraavat komennot: (https://phoenixnap.com/kb/install-we
 
 ```$ sudo add-apt-repository "deb [arch=amd64] http://download.webmin.com/download/repository sarge contrib"```
 
-	->paina enteriä
+->paina enteriä
+
 ```$ sudo apt install webmin -y```
 
 ```$ sudo ufw allow 10000/tcp```

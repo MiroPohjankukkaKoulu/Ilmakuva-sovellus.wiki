@@ -152,7 +152,7 @@ Katsotaan onko porttiauki:
 |-|-|-|
 Käyttäjätunnukset 
  käyttäjänimi salasana
-Webmin | root | Q2werty7
+Webmin root Q2werty7
 
 Linux tunnukset:
 käyttäjänimi: user	käyttäjänimi: root

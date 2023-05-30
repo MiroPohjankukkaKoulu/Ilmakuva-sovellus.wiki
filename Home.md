@@ -54,6 +54,7 @@ QGIS: Asennettu polkuun C:\Program Files\QGIS 3.30.2\
 Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)
 [Linux SRV1 Asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Linux-SRV1)
 
+Verkkoyhteydet: IP-osoite: 192.168.231.157, Gateway: 192.168.231.1, DNS: 192.168.231.153.
 
 Linux käyttäjätunnukset:
 |Käyttäjänimi|Salasana|
@@ -82,6 +83,8 @@ Portainer | admin | Q2werty7
 Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)
 
 Käyttäjänimi: User Salasana: Q2*****
+
+Verkkoyhteydet: IP-osoite: 192.168.231.156, Gateway: 192.168.231.1, DNS: 192.168.231.153.
 
 ###  Postgresql
 

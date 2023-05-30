@@ -7,6 +7,8 @@
 7. Sitten paina "select images" projektin kohdalla oikealla, jonka jälkeen valitset kuvat (ctrl pohjaan valitaksesi useamman kerallaan) ja paina "OPEN"
 8. Option kohdasta voit valita miten kuva prosessoidaan, valitse oikea. (esim fast orthophoto)
 9. Sitten paina oikealla "review", jonka jälkeen "Start Processing" ja odota että kuva on prosessoinut.
-10. 
-
-6. Avaa myös Qgis työpöydän pikakuvakkeesta.
+10. Kun kuva on prosessoinut kohtien "Tasks", "viewmap" ja "Edit" alla on plusmerkki (+), kun paina sitä aukeaa vaihtoehtoja lisää.
+11. Paina Download assets vierestä olevaa nuolen väkäistä ja sieltä paina "ALL ASSETS"
+12. Avaa Qgis työpöydän pikakuvakkeesta.
+13. paina oikealla isolla lukeva "New Projekt" tai vasen yläkulma "Project" ja sieltä "New"
+14.

@@ -150,8 +150,10 @@ Katsotaan onko porttiauki:
 
 |Käyttäjätunnukset||
 |---|---|---| 
- käyttäjänimi | salasana |
+ käyttäjänimi | salasana | i
 Webmin | root | Q2werty7
+WebODM | administrator | Q2werty
+
 
 Linux tunnukset:
 käyttäjänimi: user	käyttäjänimi: root

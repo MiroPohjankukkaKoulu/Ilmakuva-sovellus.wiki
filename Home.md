@@ -1,3 +1,7 @@
+# Ohjeet
+
+[Ohjeet](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Ohjeet-kaiken-k%C3%A4ytt%C3%B6%C3%B6n.)
+
 ## Windows Server 2019 AD
  Tietokoneen medianan käytetty : SW_DVD9_Win_Server_STD_CORE_2019_1809.7_64Bit_English_DC_STD_MLF_X22-38323.ISO
 ja sieltä laitettu desktop experience

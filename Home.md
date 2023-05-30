@@ -17,7 +17,6 @@ Käyttäjänimi: User Salasana: Q2*****
 
 [Postgres ja Pgadmin asennus ja konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi)
 
-|||
 |---|---|
 Database name | Kiiinteisto 
 Username | Postgres 

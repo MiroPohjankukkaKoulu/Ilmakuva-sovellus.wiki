@@ -149,7 +149,8 @@ Katsotaan onko porttiauki:
 ```$ sudo ufw status```
 
 |||
-Käyttäjätunnukset: 
+|-|-|-|
+Käyttäjätunnukset 
  käyttäjänimi salasana
 Webmin | root | Q2werty7
 

@@ -1,5 +1,7 @@
 
 
+
+
 ## Windows Server 2019 AD
  Tietokoneen medianan käytetty : SW_DVD9_Win_Server_STD_CORE_2019_1809.7_64Bit_English_DC_STD_MLF_X22-38323.ISO
 ja sieltä laitettu desktop experience

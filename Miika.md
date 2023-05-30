@@ -148,11 +148,10 @@ Päivitetään vielä varmuuden vuoksi palomuuri asetukset:
 Katsotaan onko porttiauki:
 ```$ sudo ufw status```
 
-|||
-|---|---|---|
-Käyttäjätunnukset 
- käyttäjänimi salasana
-Webmin root Q2werty7
+|Käyttäjätunnukset||
+|---|---|---| 
+ käyttäjänimi | salasana
+Webmin | root | Q2werty7
 
 Linux tunnukset:
 käyttäjänimi: user	käyttäjänimi: root

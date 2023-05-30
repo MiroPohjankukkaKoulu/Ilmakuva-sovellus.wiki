@@ -6,6 +6,7 @@
 - Uusi metsä 
 ```
 ## Windows SQL serveri
+Tietokoneen mediaksi valittu : en_sql_server_2019_standard_x64_dvd_46f0ba38.iso Ja sieltä Database Desktop version
 Yleiset asetukset: Suomen kieli. Järjestelmän nimi: MSSQLSRV. Käyttäjä: Administrator, salasana: Q2werty.
 
 Liittyminen domainiin: Liitetty Kiinteisto.intra-domainiin.

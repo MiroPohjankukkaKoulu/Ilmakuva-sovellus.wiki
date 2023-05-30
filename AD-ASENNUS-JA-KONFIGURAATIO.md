@@ -28,3 +28,31 @@ foreach ($user in $users) {
 }
 
 ```
+Seuraavalla powershell scriptillä saatiin lisättyä ad sta käyttäjät SQL palvelimen tietokantoihin.
+HUOM! Komennon jälkeen SQL palvelin on hyvä uudellee käynnistää jotta käyttäjät löytyvät !!! 
+
+```
+Import-Module ActiveDirectory
+Import-Module SqlServer
+
+$adUsers = Get-ADUser -Filter * -Properties *
+$serverInstance = "192.168.147.178"´
+$databaseName = "KiinteistoDrone"
+
+foreach ($user in $adUsers) {
+    $loginName = "KIINTEISTO\$($user.SamAccountName)"
+    try {
+        Invoke-Sqlcmd -ServerInstance $serverInstance -Query "CREATE LOGIN [$loginName] FROM WINDOWS;" -TrustServerCertificate
+    }
+    catch {
+        Write-Host "Error creating login for ${loginName}: $_"
+    }
+    try {
+        Invoke-Sqlcmd -ServerInstance $serverInstance -Query "USE [$databaseName]; CREATE USER [$loginName] FOR LOGIN [$loginName];" -TrustServerCertificate
+    }
+    catch {
+        Write-Host "Error creating user for ${loginName}: $_"
+    }
+}
+
+```

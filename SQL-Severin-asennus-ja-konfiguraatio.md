@@ -75,7 +75,7 @@ foreach ($user in $users) {
 $connection.Close()
 ```
 
-Käyttäjäoikeuksien määritys: Määritetty käyttäjien oikeudet käyttäen SQL-skriptejä, joilla on luotu db_datareader ja db_datawriter -roolit käyttäjille 'KIINTEISTO\jakke.jayna' ja 'KIINTEISTO\aasi.kalma'. Skriptit tallennettu nimellä "Käyttäjienoikeuksienmuutos" ja "Käyttäjienoikeuksienmuutostapa2".
+Käyttäjäoikeuksien määritys: Määritetty käyttäjien oikeudet käyttäen SQL-skriptejä, joilla on luotu db_datareader ja db_datawriter -roolit käyttäjille 'KIINTEISTO\jakke.jayna' ja 'KIINTEISTO\aasi.kalma'. Skriptit tallennettu nimellä "Käyttäjienoikeuksienmuutos"  "Käyttäjienoikeuksienmuutostapa2" ja "Käyttäjienoikeuksienmuutostapa3" Tapa 3 tulee ajaa AD koneessa, Automatisoinnin suhteen tapa 3 oli mielestäni paras varsinkin jos käyttäjiä on useampia ja suurelle määrälle tulee antaa esim lukuoikeudet tai kirjoitus yms.
 
 TAPA 1
 ```

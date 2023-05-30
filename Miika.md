@@ -8,8 +8,8 @@ Päivitetään ubuntu ensin:
 sudo apt-get update & sudo apt-get upgrade -y
 
 Asetetaan salasana root käyttäjälle:
-	$ sudo passwd root
-	salasana: Q2werty7
+$ sudo passwd root
+salasana: Q2werty7
 
 Asenna ufw palomuuri ja kytke se päälle:
 	$ sudo apt get install ufw -y

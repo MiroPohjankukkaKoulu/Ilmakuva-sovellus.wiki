@@ -9,6 +9,10 @@
 
 ## SRV2 Ubuntu kone
 
+Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)
+
+Käyttäjänimi: User Salasana: Q2*****
+
 ###  Postgresql
 
 [Postgres ja Pgadmin asennus ja konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Postgres-ja-Pgadmin-asennus-ja-konfigurointi)

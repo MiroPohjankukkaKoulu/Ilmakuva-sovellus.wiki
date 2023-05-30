@@ -13,5 +13,8 @@
 13. Avaa Qgis työpöydän pikakuvakkeesta.
 14. paina oikealla isolla lukeva "New Projekt" tai vasen yläkulma "Project" ja sieltä "New"
 15. avaa tiedostonhallinta ja sieltä sinne mihin purit zippitiedoston, avaa se kansio ja vedä vasemmassa alakulmassa qgis ruutua olevaan layer ruutuun kaikki .json loppuiset tiedostot
-16. Kun haluat tallentaa qgissitä postgresql palvelimelle paina tehtäväpalkista database, se avaa DB managerin. Sieltä valitse postgis, mahdollisesti oikealla hiiren näppäimellä "connect" johon käyttäjätunnus "postgres" salasana "Q2werty"
-17. Kun kiiinteistö on sinisellä valittu, paina import layer/file.
+16. Kun haluat tallentaa qgissitä postgresql palvelimelleon kaksi tapaa, tapa yksi kohta 17, tapa kaksi on kohdat 18-20
+17. Tallennat painamalla "project" yläpalkista ja sieltä "save to" ja sieltä postgresql, ja iseltä ok
+18. paina tehtäväpalkista database, se avaa DB managerin. Sieltä valitse postgis, mahdollisesti oikealla hiiren näppäimellä "connect" johon käyttäjätunnus "postgres" salasana "Q2werty"
+19. Kun kiiinteistö on sinisellä valittu, paina import layer/file.
+20. Good luck

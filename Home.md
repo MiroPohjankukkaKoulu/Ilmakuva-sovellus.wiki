@@ -65,6 +65,8 @@ root | Q2werty7
 
 [Portainer asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Portainer-asennus-ja-konfiguraatio)
 
+[Webmin asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Webmin)
+
 |Ohjelma|Käyttäjänimi|Salasana|
 |---|---|---| 
 Webmin | root | Q2werty7

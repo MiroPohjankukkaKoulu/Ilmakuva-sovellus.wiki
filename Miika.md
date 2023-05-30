@@ -1,9 +1,8 @@
-||==============================================||
-||	Ubuntu Docker, Webmin ja WebODM asennus	||
-||	ja konfiguraatio			||
-||						||
-||	Ubuntu 22.04 Desktop			||
-||==============================================||
+	Ubuntu Docker, Webmin ja WebODM asennus	
+	ja konfiguraatio			
+						
+	Ubuntu 22.04 Desktop			
+
 
 Päivitetään ubuntu ensin:
 sudo apt-get update & sudo apt-get upgrade -y

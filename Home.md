@@ -5,6 +5,8 @@
 - Active directory oletusasetuksilla
 - Uusi metsä 
 ```
+## Windows SQL serveri
+
 ## Window 10 työasema 
 Yleiset asetukset: Suomen kieli, englantilainen näppäinasettelu. Järjestelmän nimi: Windows10Työasema. Käyttäjä: User (ilman salasanaa).
 

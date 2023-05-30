@@ -5,7 +5,7 @@
 
 
 Päivitetään ubuntu ensin:
-'''sudo apt-get update & sudo apt-get upgrade -y'''
+```sudo apt-get update & sudo apt-get upgrade -y
 
 Asetetaan salasana root käyttäjälle:
 $ sudo passwd root

@@ -7,14 +7,14 @@ Windows Defender -asetukset: Sisääntulevien yhteyksien portti 1433 sallittu (I
 SQL Server Management Studio (SSMS) 19.0.2: Asennettu polkuun C:\Program Files (x86)\Microsoft SQL Server Management Studio 19. Uusi tietokanta: KiinteistoDrone (omistaja: KIINTEISTO\administrator).
 
 SQL Server -moduuli: Asennettu käyttäen PowerShell-komentoa Install-Module.
-Kun käyttäjät on luotu Active Directoryyn, voit lisätä heidät SQL Serveriin käyttäen SQL-skriptiä. Tässä on esimerkki SQL-skriptistä, joka lisää käyttäjän SQL Serveriin:
+Kun käyttäjät on luotu Active Directoryyn, voit lisätä heidät SQL Serveriin käyttäen SQL-skriptiä. Tässä on esimerkki SQL-skriptistä, joka lisää käyttäjän SQL Serveriin Ensimäinen scripti tulee ajaa AD konella, Ensimäinen scripti oli projektissa käytössä:
 
 ```
 Import-Module ActiveDirectory
 Import-Module SqlServer
 
 $adUsers = Get-ADUser -Filter * -Properties *
-$serverInstance = "192.168.147.178"´
+$serverInstance = "192.168.231.151"´
 $databaseName = "KiinteistoDrone"
 
 foreach ($user in $adUsers) {

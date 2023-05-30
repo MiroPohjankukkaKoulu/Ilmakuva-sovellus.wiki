@@ -1,6 +1,6 @@
-(https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx)
 Asenna nginx:
 ```$ sudo apt install nginx```
+
 
 
 

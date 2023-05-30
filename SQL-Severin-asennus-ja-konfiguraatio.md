@@ -76,3 +76,121 @@ $connection.Close()
 ```
 
 Käyttäjäoikeuksien määritys: Määritetty käyttäjien oikeudet käyttäen SQL-skriptejä, joilla on luotu db_datareader ja db_datawriter -roolit käyttäjille 'KIINTEISTO\jakke.jayna' ja 'KIINTEISTO\aasi.kalma'. Skriptit tallennettu nimellä "Käyttäjienoikeuksienmuutos" ja "Käyttäjienoikeuksienmuutostapa2".
+
+TAPA 1
+```
+MSSQLSRV,KiinteistoDrone NEW query
+
+USE [KiinteistoDrone];
+GO
+
+DECLARE @UserName NVARCHAR(128)
+DECLARE @RoleName NVARCHAR(128)
+
+-- Lisää käyttäjät ja roolit tähän taulukkoon
+DECLARE @UserRoles TABLE (UserName NVARCHAR(128), RoleName NVARCHAR(128))
+
+-- Lisää käyttäjänimi ja rooli alla olevan esimerkin mukaisesti Valuesiin voi lisätä käyttäjiä enemmän:
+INSERT INTO @UserRoles (UserName, RoleName)
+VALUES ('KIINTEISTO\jakke.jayna', 'db_datareader'),
+       ('KIINTEISTO\aasi.kalma', 'db_datawriter')
+
+DECLARE userroles_cursor CURSOR FOR
+SELECT UserName, RoleName
+FROM @UserRoles
+
+OPEN userroles_cursor
+
+FETCH NEXT FROM userroles_cursor INTO @UserName, @RoleName
+
+WHILE @@FETCH_STATUS = 0
+BEGIN
+    EXEC sp_addrolemember @RoleName, @UserName
+    FETCH NEXT FROM userroles_cursor INTO @UserName, @RoleName
+END
+
+CLOSE userroles_cursor
+DEALLOCATE userroles_cursor
+
+
+Execute F5!
+Tallenettu
+C:\Users\administrator.KIINTEISTO\Documents\SQL Server Management Studio nimellä Käyttäjienoikeuksienmuutos
+```
+TAPA 2
+```
+MSSQLSRV,KiinteistoDrone NEW query
+
+USE [KiinteistoDrone];
+GO
+
+CREATE PROCEDURE [dbo].[AssignUserRole]
+    @UserName NVARCHAR(128),
+    @RoleName NVARCHAR(128)
+AS
+BEGIN
+    SET NOCOUNT ON;
+    EXEC sp_addrolemember @RoleName, @UserName;
+END;
+GO
+execute F5 ! 
+
+USE [KiinteistoDrone];
+GO
+
+DECLARE @UserName NVARCHAR(128)
+DECLARE @RoleName NVARCHAR(128)
+
+-- Muuta arvoja tarpeidesi mukaan
+SET @UserName = 'KIINTEISTO\pasi.pitkamieli'
+SET @RoleName = 'db_datareader'
+Käytä joka yllä tai alla olevaa pohjaa vaihtaaksesi käyttäjä oikeuksia, toinen täytyy siksi aikaa poistaa !
+SET @UserName = 'KIINTEISTO\jonne.janttari'
+SET @RoleName = 'db_datawriter'
+EXEC [dbo].[AssignUserRole] @UserName, @RoleName
+Tallennettu
+ C:\Users\administrator.KIINTEISTO\Documents\SQL Server Management Studio nimellä Käyttäjienoikeuksienmuutostapa2
+```
+Tapa 3 ADSTA SQL TIETOKANTAAN RYHMÄN LISÄYS
+Tehty uusi ryhmä ad hen nimeltä:DroneSQLlukijat
+Käyttäjä Lukija1 ja lukija2 on lisätty tähän ryhmään Salasana: Q2werty
+Alla oleva scripti tulee ajaa powershell ise ssä. rivillä 4-7 tietoja voidaan tarpeen mukaan muuttaa.
+```
+Import-Module ActiveDirectory
+Import-Module SqlServer
+
+$ADGroupName = "DroneSQLlukijat"
+$serverInstance = "MSSQLSRV"
+$databaseName = "KiinteistoDrone"
+$roleName = "db_datareader"  
+Useampi rooli voi olla $roleNames = @("db_datareader", "db_datawriter")
+
+$group = Get-ADGroup -Identity $ADGroupName
+$groupSid = $group.SID.Value
+
+$loginName = "KIINTEISTO\$($group.Name)"
+
+try {
+    Invoke-Sqlcmd -ServerInstance $serverInstance -Query "CREATE LOGIN [$loginName] FROM WINDOWS WITH DEFAULT_DATABASE=[master], DEFAULT_LANGUAGE=[us_english], SID = $($groupSid);" -TrustServerCertificate
+}
+catch {
+    Write-Host "Error creating login for ${loginName}: $_"
+}
+
+try {
+    Invoke-Sqlcmd -ServerInstance $serverInstance -Query "USE [$databaseName]; CREATE USER [$loginName] FOR LOGIN [$loginName];" -TrustServerCertificate
+}
+catch {
+    Write-Host "Error creating user for ${loginName}: $_"
+}
+
+try {
+    Invoke-Sqlcmd -ServerInstance $serverInstance -Query "USE [$databaseName]; EXEC sp_addrolemember @RoleName = '$roleName', @MemberName = '$loginName';" -TrustServerCertificate
+}
+catch {
+    Write-Host "Error adding ${loginName} to the ${roleName} role: $_"
+}
+```
+
+
+

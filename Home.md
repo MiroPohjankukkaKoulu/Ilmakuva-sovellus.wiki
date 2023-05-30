@@ -55,6 +55,8 @@ Linux käyttäjätunnukset:
 User | Q2werty
 root | Q2werty7
 
+[Docker ja kilkkeiden asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/Docker-ja-kilkkeet-asennus-ja-konfigurointi)
+
 
 
 |Ohjelma|Käyttäjänimi|Salasana|

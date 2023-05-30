@@ -46,6 +46,6 @@ Lisätään vielä AD:hen luotu sudo käyttäjäryhmä sudoers.conf
 
 ```$ sudo visudo```
 
-Ja lisätään tiedostoon seuraava lause jotta sudo ryhmässä olevat AD käyttäjät saavat sudo oikeudet
+Ja lisätään tiedostoon seuraava lause jotta sudo ryhmässä olevat AD käyttäjät saavat sudo oikeudet:
 
 ```%sudo@kiinteisto.intra ALL=(ALL:ALL) ALL```

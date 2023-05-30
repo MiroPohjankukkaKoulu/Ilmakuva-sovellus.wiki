@@ -64,10 +64,3 @@ Username | Postgres
 Password | Q2werty
 
 
-
-## Windows työasema
-```
--Windows 10 64bit
--rsat active directory domain services and lightweight directory tools
--pgadmin4
-```

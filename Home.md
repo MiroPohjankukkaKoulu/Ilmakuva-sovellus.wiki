@@ -5,6 +5,7 @@
 - Active directory oletusasetuksilla
 - Uusi metsä 
 ```
+## Window 10 työasema 
 ## SRV1 Ubuntu kone
 
 ## SRV2 Ubuntu kone

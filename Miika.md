@@ -150,7 +150,7 @@ Katsotaan onko porttiauki:
 
 |Käyttäjätunnukset||
 |---|---|---| 
- käyttäjänimi | salasana
+ käyttäjänimi | salasana |
 Webmin | root | Q2werty7
 
 Linux tunnukset:

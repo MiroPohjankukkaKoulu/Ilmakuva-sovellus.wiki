@@ -7,7 +7,7 @@ Tee webodm konfikuraatio nginxiin:
 Lisää seuraava avautuneeseen tiedostoon:
 ```server {
     listen 80;
-    server_name webodm.kiinteisto.com;
+    server_name webodm.kiinteisto.intra;
 
     location / {
         proxy_pass http://192.168.231.156:8001;
@@ -23,11 +23,11 @@ Tee portainer konfiguraatio nginxiin:
 
 Lisää seuraava avautuneeseen tiedostoon:
 ```server {
-    listen 9445;
-    server_name portainer.kiinteisto.com;
+    listen 80;
+    server_name portainer.kiinteisto.intra;
 
     location / {
-        proxy_pass http://192.168.231.156:9445;
+        proxy_pass http://192.168.231.156:9000;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;

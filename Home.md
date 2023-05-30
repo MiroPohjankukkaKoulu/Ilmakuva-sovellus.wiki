@@ -69,6 +69,8 @@ root | Q2werty7
 
 [WebODM Asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/WebODM-Asennus)
 
+[Nginx asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/nginx-yms-jutut)
+
 |Ohjelma|Käyttäjänimi|Salasana|
 |---|---|---| 
 Webmin | root | Q2werty7

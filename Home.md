@@ -17,6 +17,7 @@ Verkkoyhteydet: IP-osoite: 192.168.231.151, Gateway: 192.168.231.1, DNS: 192.168
 SQL Server -asennus:[Sql Asennus](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/SQL-Severin-asennus-ja-konfiguraatio)
 
 ## Window 10 työasema 
+Asennettu windows koneen versio : SW_DVD9_Win_Pro_10_22H2_64BIT_English_Pro_Ent_EDU_N_MLF_X23-20019.ISO mediaksi valittu win 10 education
 Yleiset asetukset: Suomen kieli, englantilainen näppäinasettelu. Järjestelmän nimi: Windows10Työasema. Käyttäjä: User (ilman salasanaa).
 
 Liittyminen domainiin: Järjestelmä liitetty Kiinteisto.intra-domainiin.

@@ -47,6 +47,18 @@ QGIS: Asennettu polkuun C:\Program Files\QGIS 3.30.2\
 
 ## SRV1 Ubuntu kone
 
+Linux käyttäjätunnukset:
+|Käyttäjänimi|Salasana|
+|---|---|
+User | Q2werty
+root | Q2werty7
+
+|Ohjelma|Käyttäjänimi|Salasana|
+|---|---|---| 
+Webmin | root | Q2werty7
+WebODM | administrator | Q2werty
+Portainer | admin | Q2werty7
+
 ## SRV2 Ubuntu kone
 
 Ensin Ubuntu-64bit asennetaan koneelle vakio asetuksilla. (media ubuntu-22.04-desktop-amd64.iso)

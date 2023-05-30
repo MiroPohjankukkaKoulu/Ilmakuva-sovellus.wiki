@@ -17,9 +17,11 @@ Asenna ufw palomuuri ja kytke se päälle:
 Lisätään WebODM Linux kone AD:hen: (https://ubuntu.com/server/docs/service-sssd-ad)
 
 Vaihdetaan ensin tietokoneen nimi:
+
 ```$ sudo hostnamectl set-hostname WebODM-Linux```
 
 Ladataan ja asennetaan tarvittavat paketit:
+
 ```$ sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit```
 
 Etsitään foresti:

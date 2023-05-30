@@ -9,4 +9,22 @@ Tehtiin uusi kansio
 
 C:\Users\New folder.    jonka sisälle laitettiin NewUsers.csv tiedosto
 
-Tämän jälkeen avattiin power shell ise administraatorin oikeuksin ja syötettiin seuraa vaa koodi/komento 
+Tämän jälkeen avattiin power shell ise administraatorin oikeuksin ja syötettiin seuraavaa koodi/komento powershellissä
+```
+Import-Module ActiveDirectory
+
+$users = Import-Csv -Path "C:\Users\New folder\NewUsers.csv"
+
+foreach ($user in $users) {
+    $firstName = $user.GivenName
+    $lastName = $user.Surname
+    $name = $user.Name
+    $samAccountName = $user.SamAccountName
+    $userPrincipalName = $user.UserPrincipalName
+
+    $newUser = New-ADUser -Name $name -GivenName $firstName -Surname $lastName -SamAccountName $samAccountName -UserPrincipalName $userPrincipalName -AccountPassword (ConvertTo-SecureString -AsPlainText "Q2werty" -Force) -Enabled $true -PassThru
+
+    Add-ADGroupMember -Identity "ADKiinteistoUsers" -Members $newUser
+}
+
+```

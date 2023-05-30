@@ -1,6 +1,6 @@
 ## Windows Server 2019 AD 
 ```
-Asennus ja konfiguraatiot: https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/AD-ASENNUS-JA-KONFIGURAATIO
+Asennus ja konfiguraatiot: [AD konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/AD-ASENNUS-JA-KONFIGURAATIO)
 ```
 ## Windows SQL serveri
 Tietokoneen mediaksi valittu : en_sql_server_2019_standard_x64_dvd_46f0ba38.iso Ja sieltä Database Desktop version

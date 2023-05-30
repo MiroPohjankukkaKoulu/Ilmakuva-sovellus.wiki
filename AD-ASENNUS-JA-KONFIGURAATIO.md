@@ -98,3 +98,4 @@ catch {
 }
 
 ```
+Group policy, ladattu ms sivuilta MicrosoftEdgePolicyTemplates.cab tiedosto se purettu ja viety  C:\Windows\PolicyDefinitions\en-us\ paikkaan. tämä jälkeen tehty uusi group policy ja sieltä asetettu Edgeen http://portainer.kiinteisto.intra kotisivuksi ja http://webodm.kiinteisto.intra aina aukeavaksi uudeksi sivuksi.

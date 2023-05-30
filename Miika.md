@@ -149,7 +149,7 @@ Katsotaan onko porttiauki:
 ```$ sudo ufw status```
 
 |||
-|-|-|-|
+|---|---|---|
 Käyttäjätunnukset 
  käyttäjänimi salasana
 Webmin root Q2werty7

@@ -1,5 +1,18 @@
-## Windows Server 2019 AD 
+## Windows Server 2019 AD
+ Tietokoneen medianan käytetty : SW_DVD9_Win_Server_STD_CORE_2019_1809.7_64Bit_English_DC_STD_MLF_X22-38323.ISO
+ja sieltä laitettu desktop experience
 
+Yleiset asetukset: Suomen kieli. Järjestelmän nimi: ADKIINTEISTO. Käyttäjä: Administrator, salasana: Q2werty.
+
+Päivitykset ja lisäasennukset: Windows ja VMware Tools päivitetty.
+
+Verkkoyhteydet: IP-osoite: 192.168.231.153, Gateway: 192.168.231.1.
+
+Active Directory Domain Services (AD DS): Asennettu ja promotoitu domain controlleriksi.
+
+Uusi metsä: Kiinteisto.intra
+Directory Services Restore Mode (DSRM) salasana: Q2werty
+NetBIOS-nimi: KIINTEISTO
 Asennus ja konfiguraatiot: [AD konfiguraatio](https://github.com/MiroPohjankukkaKoulu/Ilmakuva-sovellus/wiki/AD-ASENNUS-JA-KONFIGURAATIO)
 
 ## Windows SQL serveri

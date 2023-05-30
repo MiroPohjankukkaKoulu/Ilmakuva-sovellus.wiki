@@ -98,4 +98,8 @@ catch {
 }
 
 ```
+Dnssään menty ja tehty forward lookup zoneen uudet hostit :Webodm ja portainer nimiset. molempiin on laitettu ubuntu srv 2 verkko osoite 192.168.231.156
+jotta ei tarvitse ip osoitetta kirjoittaa kun menee win 10 työasemalla portaineriin tai webodmään. dns palvelimeen ei muuten ole koskettu se on luotu samassa kun active directory on luotu.
+
+
 Group policy, ladattu ms sivuilta MicrosoftEdgePolicyTemplates.cab tiedosto se purettu ja viety  C:\Windows\PolicyDefinitions\en-us\ paikkaan. tämä jälkeen tehty uusi group policy ja sieltä asetettu Edgeen http://portainer.kiinteisto.intra kotisivuksi ja http://webodm.kiinteisto.intra aina aukeavaksi uudeksi sivuksi.

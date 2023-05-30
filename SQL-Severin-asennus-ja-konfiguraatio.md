@@ -10,6 +10,31 @@ SQL Server -moduuli: Asennettu käyttäen PowerShell-komentoa Install-Module.
 Kun käyttäjät on luotu Active Directoryyn, voit lisätä heidät SQL Serveriin käyttäen SQL-skriptiä. Tässä on esimerkki SQL-skriptistä, joka lisää käyttäjän SQL Serveriin:
 
 ```
+Import-Module ActiveDirectory
+Import-Module SqlServer
+
+$adUsers = Get-ADUser -Filter * -Properties *
+$serverInstance = "192.168.147.178"´
+$databaseName = "KiinteistoDrone"
+
+foreach ($user in $adUsers) {
+    $loginName = "KIINTEISTO\$($user.SamAccountName)"
+    try {
+        Invoke-Sqlcmd -ServerInstance $serverInstance -Query "CREATE LOGIN [$loginName] FROM WINDOWS;" -TrustServerCertificate
+    }
+    catch {
+        Write-Host "Error creating login for ${loginName}: $_"
+    }
+    try {
+        Invoke-Sqlcmd -ServerInstance $serverInstance -Query "USE [$databaseName]; CREATE USER [$loginName] FOR LOGIN [$loginName];" -TrustServerCertificate
+    }
+    catch {
+        Write-Host "Error creating user for ${loginName}: $_"
+    }
+}
+```
+
+```
 css
 Copy code
 CREATE LOGIN [DOMAIN\username] FROM WINDOWS;
